@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolution</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Startbildschirm -->
+<div id="start" class="screen">
+  <h1>Evolution</h1>
+  <p class="sub">Keine Fitnessfunktion – nur Fressen, Teilen und Sterben.</p>
+  <section>
+    <h2>Welt</h2>
+    <div id="worlds" class="worlds"></div>
+  </section>
+  <section>
+    <h2>Startarten <small>(bis zu 3)</small></h2>
+    <div id="species" class="species"></div>
+    <button id="addSpecies">+ Art hinzufügen</button>
+  </section>
+  <section>
+    <h2>Mutationsrate: <span id="mutVal"></span></h2>
+    <input type="range" id="mutation" min="0" max="0.2" step="0.005">
+  </section>
+  <button id="startBtn" class="big">Simulation starten</button>
+</div>
+
+<!-- Spielansicht -->
+<div id="game" class="screen hidden">
+  <div class="toolbar">
+    <button id="pauseBtn">Pause</button>
+    <label>Tempo <select id="speedSel">
+      <option value="1">1×</option><option value="2">2×</option><option value="5">5×</option>
+      <option value="10">10×</option><option value="20">20×</option>
+    </select></label>
+    <button id="restartBtn">Neustart</button>
+    <button id="backBtn">Zurück zum Start</button>
+    <span id="worldInfo"></span>
+  </div>
+  <div class="main">
+    <div class="left">
+      <div class="canvasWrap">
+        <canvas id="world"></canvas>
+        <div id="extinct" class="overlay hidden">
+          <div class="box">
+            <h2>Alle Kreaturen sind ausgestorben.</h2>
+            <p id="extinctInfo"></p>
+            <button id="extinctRestart">Neustart</button>
+            <button id="extinctBack">Zurück zum Start</button>
+          </div>
+        </div>
+      </div>
+      <canvas id="chart" height="120"></canvas>
+    </div>
+    <aside class="side">
+      <h3>Population</h3>
+      <div id="popStats"></div>
+      <h3>Durchschnittliche Gene</h3>
+      <div id="geneBars"></div>
+      <h3>Ausgewählte Kreatur</h3>
+      <div id="inspect" class="muted">Klicke auf eine Kreatur.</div>
+    </aside>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="sim.js"></script>
+<script src="render.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

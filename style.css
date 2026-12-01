@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #15181c; color: #e6e6e6; }
+button { background: #2d6cdf; color: #fff; border: 0; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+button:hover { background: #3b7cf0; }
+button.secondary { background: #3a3f47; }
+button.sel { outline: 2px solid #ffd54a; }
+.hidden { display: none !important; }
+.muted { color: #8b939c; }
+.screen { padding: 16px; }
+#start { max-width: 1000px; margin: 0 auto; }
+h1 { margin: 0; }
+.sub { color: #9aa3ad; margin-top: 4px; }
+section { margin: 18px 0; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+.worlds { display: flex; flex-wrap: wrap; gap: 8px; }
+.worlds button { min-width: 140px; padding: 14px; text-align: left; }
+.worlds button small { display: block; opacity: .8; font-size: 12px; }
+.species { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+.sp { background: #22262c; border-radius: 6px; padding: 10px; width: 310px; }
+.sp .head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.sp .tpl { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.sp .tpl button { font-size: 12px; padding: 3px 6px; background: #3a3f47; }
+.row { display: grid; grid-template-columns: 110px 1fr 40px; align-items: center; gap: 6px; font-size: 13px; }
+.row input[type=range] { width: 100%; }
+.big { font-size: 18px; padding: 12px 28px; }
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.toolbar select { margin-left: 4px; }
+#worldInfo { margin-left: 8px; color: #9aa3ad; }
+.main { display: flex; gap: 12px; align-items: flex-start; }
+.left { flex: 1; min-width: 0; }
+.canvasWrap { position: relative; }
+#world { width: 100%; display: block; border-radius: 6px; cursor: crosshair; }
+#chart { width: 100%; display: block; margin-top: 8px; background: #1d2025; border-radius: 6px; }
+.side { width: 260px; flex-shrink: 0; background: #1d2025; border-radius: 6px; padding: 10px; font-size: 13px; }
+.side h3 { font-size: 14px; margin: 10px 0 6px; }
+.bar { margin-bottom: 5px; }
+.bar .lbl { display: flex; justify-content: space-between; }
+.bar .track { height: 7px; background: #33383f; border-radius: 4px; overflow: hidden; }
+.bar .fill { height: 100%; background: #5fb3ff; }
+.overlay { position: absolute; inset: 0; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; border-radius: 6px; }
+.overlay .box { background: #22262c; padding: 20px 28px; border-radius: 8px; text-align: center; }
+.kv { display: flex; justify-content: space-between; }
+.legend span { display: inline-block; width: 10px; height: 10px; margin-right: 4px; border-radius: 2px; }
+@media (max-width: 800px) { .main { flex-direction: column; } .side { width: 100%; } }
